@@ -16,7 +16,7 @@ import tempfile
 from google import genai
 from google.genai import types
 
-API_KEY = "AIzaSyAixwk7zOJ4sPOxHQsvOvTxelf1gk_aI5E"
+API_KEY = "AIzaSyDfasG2pCWHpqh_Q801_9Jkpxt7Rimh3hQ"
 
 PROMPT = """Extract printed and handwritten Arabic and French text from this Moroccan birth certificate.
 This is a FULL PAGE image (I0) containing the act body, the margin identification, AND 2 mentions (marginal notes).
